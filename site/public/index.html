@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="da">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta name="color-scheme" content="dark light">
+  <meta name="theme-color" content="#05080c">
+  <meta name="description" content="Træn til eksamen i Forretningsforståelse (cybersikkerhed): eksamenssimulering på tid, træning efter emne og spørgsmålstype, og et overblik over dine resultater.">
+  <title>Cybersikkerhed eksamen</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/chakra-petch-700.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+  <link rel="preload" href="fonts/ibm-plex-sans.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+  <link rel="stylesheet" href="css/fonts.css">
+  <link rel="stylesheet" href="css/app.css">
+  <link rel="stylesheet" href="css/intro.css">
+  <script type="module" src="js/app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Spring til indhold</a>
+  <div class="page">
+    <header class="hero" id="hero">
+      <div class="hero-top">
+        <div class="badge">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"></path><path d="m9 12 2 2 4-4"></path></svg>
+          Eksamenstræning · Forretningsforståelse
+        </div>
+        <div id="heroToggle"></div>
+      </div>
+      <h1 aria-label="Cybersikkerhed eksamen"><span class="h1-main" data-decrypt="">Cybersikkerhed</span> <span class="h1-accent" data-decrypt="">eksamen</span><span class="cursor" aria-hidden="true"></span></h1>
+      <p class="hero-text">Træn til den skriftlige eksamen: 2 timer med multiple choice i forskellige varianter. Spørgsmål og svarmuligheder blandes ved hver start, så du kan øve dig realistisk.</p>
+      <div id="navSlot"></div>
+    </header>
+
+    <main id="main" tabindex="-1"></main>
+
+    <footer class="footer">
+      <p>Spørgsmålene er skrevet ud fra undervisningens materiale, bogen og casen. De er ikke gennemgået eller godkendt af underviserne.</p>
+      <button class="link-btn replay-intro" id="replayIntro" type="button">Afspil intro igen</button>
+    </footer>
+  </div>
+
+  <div class="modal-overlay" id="confirmOverlay" hidden>
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="confirmTitle" aria-describedby="confirmText">
+      <h3 id="confirmTitle">Er du sikker?</h3>
+      <p id="confirmText"></p>
+      <div class="modal-actions">
+        <button class="secondary" id="confirmCancel" type="button">Fortryd</button>
+        <button class="primary" id="confirmOk" type="button">OK</button>
+      </div>
+    </div>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <noscript><p class="noscript">Siden kræver, at JavaScript er slået til.</p></noscript>
+</body>
+</html>

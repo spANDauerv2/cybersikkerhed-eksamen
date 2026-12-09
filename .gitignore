@@ -1,0 +1,12 @@
+# Brugerdata fra serveren – må aldrig i git
+site/data/
+
+# Genereres af database/build.js (sitets egen kopi ligger i site/public/data/)
+database/dist/
+
+# Kursusmateriale og pakker hører ikke til i repositoriet
+Data/
+*.zip
+node_modules/
+.DS_Store
+Thumbs.db

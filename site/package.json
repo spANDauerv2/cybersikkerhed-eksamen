@@ -1,0 +1,13 @@
+{
+  "name": "cybersikkerhed-eksamen",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Eksamenstræning i Forretningsforståelse (cybersikkerhed) – uden eksterne pakker.",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
