@@ -111,17 +111,6 @@ Q: Alle medarbejdere gennemfører et årligt e-læringskursus om GDPR og får et
 - [ ] Har alle bestået med mindst 80 % rigtige?
 E: Fluebenet viser, at kurset er gennemført – ikke at adfærden er ændret. Det er netop her, adfærdsdesign kommer ind: hvad står i vejen for den ønskede adfærd?
 
-### adf-010
-type: single
-level: 2
-topic: Adfærdsdesign
-Q: Hvad kaldes adfærdsdesign ofte på engelsk?
-- [x] Nudging
-- [ ] Phishing
-- [ ] Gaming
-- [ ] Hacking
-E: Adfærdsdesign handler om at gøre det "ønskede" valg til det lette valg – på engelsk ofte kaldet nudging.
-
 ### adf-011
 scope: book
 ref: K7
@@ -452,7 +441,6 @@ Q: Medarbejdere sætter jævnligt en sko i en dør, der skal holdes lukket af he
 - [ ] Indføre en sanktion for de medarbejdere, der bliver taget i at holde døren åben
 - [ ] Fjerne døren, så der ikke længere er noget at sætte en sko i klemme i
 E: Med SD-modellen starter man med at definere den ønskede adfærd og diagnosticere, hvad der hindrer den – fx at døren bruges til at bære varer, eller at kortlæseren er langsom.
-
 
 ### adf-038
 type: sort

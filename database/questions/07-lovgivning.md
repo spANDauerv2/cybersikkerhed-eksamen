@@ -351,17 +351,6 @@ Q: Hvad dækker begrebet cyberhygiejne?
 - [ ] Avancerede forsvarsmetoder mod statssponsorerede angribere
 E: Cyberhygiejne er de grundlæggende foranstaltninger og daglige sikkerhedsvaner, praksisser og procedurer, der beskytter netværk, systemer og data mod almindelige trusler (NIS2-lovens § 6, nr. 7).
 
-### lov-032
-type: single
-level: 1
-topic: GDPR
-Q: Hvornår fik GDPR virkning?
-- [x] 25. maj 2018
-- [ ] 1. juli 2025
-- [ ] 17. januar 2025
-- [ ] 1. januar 2016
-E: GDPR blev vedtaget i 2016 og fik virkning 25. maj 2018. 17. januar 2025 er DORA, og 1. juli 2025 er den danske NIS2-lov.
-
 ### lov-033
 type: single
 level: 2
@@ -460,17 +449,6 @@ Q: En virksomhed gemmer CV'er fra afviste ansøgere i ti år "hvis nu". Hvilket 
 - [ ] Integritet og fortrolighed
 - [ ] Dataportabilitet
 E: Personoplysninger må kun opbevares, så længe det er nødvendigt for formålet. Når ansøgningsforløbet er slut, skal CV'erne som udgangspunkt slettes.
-
-### lov-042
-type: single
-level: 2
-topic: GDPR
-Q: Hvor mange lovlige behandlingsgrundlag findes der i GDPR, hvoraf mindst ét skal være opfyldt?
-- [x] Seks
-- [ ] Fire
-- [ ] Tre
-- [ ] Otte
-E: Art. 6 har seks grundlag: samtykke, kontrakt, retlig forpligtelse, vitale interesser, samfundets interesse/offentlig myndighedsudøvelse og legitim interesse.
 
 ### lov-043
 type: multi
@@ -696,17 +674,6 @@ Q: Hvem fører kontrol med DORA i Danmark?
 - [ ] Erhvervsstyrelsen
 E: Finanstilsynet fører kontrol med DORA. Forordningen har virkning fra 17. januar 2025.
 
-### lov-064
-type: single
-level: 1
-topic: DORA
-Q: Fra hvilken dato har DORA virkning?
-- [x] 17. januar 2025
-- [ ] 25. maj 2018
-- [ ] 1. juli 2025
-- [ ] 1. august 2024
-E: DORA blev vedtaget i 2022 og har virkning fra 17. januar 2025. 25. maj 2018 er GDPR, 1. juli 2025 den danske NIS2-lov, og 1. august 2024 AI Act'ens ikrafttræden.
-
 ### lov-065
 type: multi
 level: 2
@@ -912,17 +879,6 @@ Q: Par eksemplerne med det minimumskrav i NIS2-loven, de hører under.
 - En politik for brug af kryptering => Kryptografi og kryptering
 - Adgangskontrolpolitik og forvaltning af aktiver => Personalesikkerhed og adgangskontrol
 E: NIS2-lovens § 6, stk. 1 rummer ti minimumsforanstaltninger, bl.a. risikoanalyse, hændelseshåndtering, driftskontinuitet, forsyningskædesikkerhed, cyberhygiejne og uddannelse, kryptografi, personalesikkerhed og adgangskontrol samt MFA.
-
-### lov-083
-type: single
-level: 2
-topic: GDPR
-Q: Hvad gælder for GDPR's ikrafttræden?
-- [x] Trådte i kraft i maj 2016 og har haft virkning siden maj 2018
-- [ ] Trådte i kraft i maj 2018 og har haft virkning fra januar 2025
-- [ ] Trådte i kraft i januar 2025 og gælder fra oktober 2024
-- [ ] Trådte i kraft i maj 2016 og gælder for offentlige myndigheder
-E: GDPR trådte i kraft den 24. maj 2016 og har haft virkning siden den 25. maj 2018. 17. januar 2025 er datoen for DORA.
 
 ### lov-084
 type: single

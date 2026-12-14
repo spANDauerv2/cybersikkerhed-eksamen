@@ -41,17 +41,6 @@ Q: Hvilke fordele er der ved at arbejde efter en anerkendt standard? (Vælg alle
 - [ ] Man bliver automatisk compliant med al lovgivning
 E: Standarder giver fuld dækning af emnet, international erfaring, færdige værktøjer, mulighed for benchmark, fælles sprog og let dokumentation – men de erstatter ikke risikovurderingen eller sikrer automatisk compliance.
 
-### std-004
-type: single
-level: 1
-topic: ISO 27001
-Q: Hvad er den korrekte, fulde betegnelse for den nyeste version af ISO 27001?
-- [x] ISO/IEC 27001:2022
-- [ ] ISO/IEC 27001:2013
-- [ ] ISO 27001:2005/NIST
-- [ ] ISO/IEC 27002:2022
-E: Den korrekte henvisning er ISO/IEC 27001:2022 – IEC (International Electrotechnical Commission) indgår i arbejdet. Standarden udkom første gang i 2005 og blev opdateret i 2013 og 2022. ISO 27002 er vejledningen til foranstaltningerne.
-
 ### std-005
 type: single
 level: 2
@@ -83,17 +72,6 @@ Q: Par typerne af sikkerhedsforanstaltninger med et eksempel.
 - Opdagende => Overvågning og logning, der afslører et igangværende angreb
 - Korrigerende => Gendannelse fra backup efter et ransomware-angreb
 E: En foranstaltning kan forebygge, opdage eller korrigere – eller en kombination af disse.
-
-### std-008
-type: single
-level: 1
-topic: ISO 27001
-Q: Hvad er "Annex A" i ISO 27001?
-- [x] En liste over foranstaltninger, som alle skal vurderes
-- [ ] En skabelon til virksomhedens informationssikkerhedspolitik
-- [ ] En vejledning i, hvordan man bliver certificeret hurtigst
-- [ ] En oversigt over EU-lovgivning, som standarden opfylder
-E: Annex A er listen over sikkerhedsforanstaltninger (93 i 2022-versionen). Med udgangspunkt i risikovurderingen skal organisationen begrunde, om hver foranstaltning finder anvendelse.
 
 ### std-009
 type: single
@@ -127,17 +105,6 @@ Q: Hvilke fire temaer er sikkerhedsforanstaltningerne i ISO 27001:2022/27002:202
 - [ ] Strategiske, taktiske, operationelle og tekniske
 - [ ] Forebyggende, opdagende, korrigerende og kompenserende
 E: De 93 foranstaltninger er fordelt på fire temaer: organisatoriske (37), menneskelige (8), fysiske (14) og teknologiske (34). Identify/Protect/Detect/Respond er NIST CSF-funktioner.
-
-### std-012
-type: single
-level: 1
-topic: ISO 27001
-Q: Hvor mange sikkerhedsforanstaltninger indeholder Annex A i ISO 27001:2022?
-- [x] 93
-- [ ] 18
-- [ ] 114
-- [ ] 153
-E: 2022-versionen har 93 foranstaltninger (2013-versionen havde 114). 18 er antallet af CIS-kontroller, og 153 er antallet af "safeguards" i CIS Controls v8.
 
 ### std-013
 scope: book

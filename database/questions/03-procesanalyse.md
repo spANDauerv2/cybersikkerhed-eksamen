@@ -93,17 +93,6 @@ Q: Hvorfor er et swimlanediagram nyttigt i et sikkerhedsperspektiv?
 - [ ] Det viser, hvilke love processen er omfattet af
 E: Overgangene mellem aktører er ofte dér, hvor data sendes, kopieres eller kan gå tabt – og dermed dér, hvor sikkerhedsrisici opstår.
 
-### proc-009
-type: single
-level: 1
-topic: Procesbeskrivelse
-Q: Hvilken standard bruges ofte til at tegne og dokumentere forretningsprocesser?
-- [x] BPMN
-- [ ] BMC
-- [ ] SWOT
-- [ ] RACI
-E: Bogen (kap. 2) anbefaler fx BPMN (Business Process Model and Notation). BMC beskriver forretningsmodellen, SWOT er en situationsanalyse, og RACI fordeler ansvar.
-
 ### proc-010
 type: multi
 level: 2
@@ -663,7 +652,6 @@ Q: Hvilken model præsenterer Modul 3 som "en anden tilgang" til at få indsigt 
 - [ ] Kotters 8 trin
 - [ ] NIST CSF 2.0
 E: Ud over procesbeskrivelser og swimlanes bruger Modul 3 Porters værdikædeanalyse til at finde ud af, hvor der skabes værdi, og hvor de kritiske processer og systemer er.
-
 
 ### proc-059
 type: sort

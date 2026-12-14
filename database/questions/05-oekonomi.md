@@ -222,17 +222,6 @@ Q: Hvilke af følgende er indirekte omkostninger ved en sikkerhedshændelse? (V�
 - [ ] Konsulenttimer til gendannelse
 E: Direkte omkostninger er fx nyt udstyr og konsulenter til reetablering. Indirekte omkostninger viser sig over tid: mistede kunder, omdømme og dyrere forsikring.
 
-### oko-020
-type: single
-level: 2
-topic: Konsekvensanalyse
-Q: Hvad betyder ALARP?
-- [x] Risikoen skal ned, så langt det er rimeligt og praktisk muligt
-- [ ] Alle risici skal fjernes, før et system må sættes i drift
-- [ ] Risikoen må accepteres, hvis den er lavere end forsikringens dækning
-- [ ] Risikoen skal overføres til en leverandør, når den er for høj
-E: ALARP = As Low As Reasonably Practicable. Man skal ikke fjerne al risiko for enhver pris, men reducere den så meget, som det er rimeligt og praktisk muligt.
-
 ### oko-021
 type: single
 level: 2
@@ -254,17 +243,6 @@ Q: En phishing-kampagne for medarbejderne koster 50.000 kr. Hvad bør være i fo
 - [ ] At kampagnen kan fjerne al risiko for phishing-angreb
 - [ ] Hvilke medarbejdere der skal deltage i kampagnen
 E: Ledelsen skal kunne se værdien: hvilke tab undgås i forhold til prisen. Det tekniske indhold er ikke beslutningsrelevant, og ingen kampagne fjerner al risiko.
-
-### oko-023
-type: match
-level: 1
-topic: ROSI
-Q: Par ROSI-variablerne med deres betydning.
-- SLE (Single Loss Expectancy) => Tab pr. hændelse i kroner
-- ARO (Annual Rate of Occurrence) => Antal hændelser pr. år
-- ALE (Annual Loss Expectancy) => Forventet årligt tab uden tiltaget
-- Mitigeringsgrad => Den andel af tabet, tiltaget fjerner
-E: ALE = SLE × ARO. Mitigeringsgraden angives som decimaltal mellem 0 og 1 (60 % = 0,60), og investeringen er tiltagets årlige omkostning.
 
 ### oko-024
 type: single
@@ -619,7 +597,6 @@ Q: Hvad indeholder det første afsnit, "Resume", i businesscase-skabelonen?
 - [ ] En komplet risikovurdering med risikomatrix som bilag
 - [ ] En liste over de leverandører, der har givet tilbud
 E: Resumeet opsummerer kort formålet (problemet/risikoen), forslaget (løsningen) og resultatet (øget sikkerhed, reduceret risiko, compliance, besparelser).
-
 
 ### oko-055
 type: sort

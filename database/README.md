@@ -2,9 +2,9 @@
 
 Practice questions for the exam in *Forretningsforståelse* (Professionsbachelor i cybersikkerhed, Erhvervsakademi Aarhus). The questions are in Danish. They were written from the course material in `../Data`: the slides for all modules (1–7, 8A, 8B, 9, 10 and 13–17), the teachers' multiple-choice sets, the Hvedebro case and the module cases, the guides in the supplementary material (SAMSIK, CFCS, Digitaliseringsstyrelsen), the Datatilsynet leaflet, the curriculum and the textbook *Cybersikkerhed – helt sikkert!* (Boman & Dirac, 2024). The website in `../site` uses them.
 
-The bank has **1035 questions**: 751 single-answer, 130 multiple-answer, 60 ordering and 94 matching. They are split into two kinds:
+The bank has **1006 questions**: 727 single-answer, 127 multiple-answer, 59 ordering and 93 matching. They are split into two kinds:
 
-- **783 general questions (the exam pool).** These test the topics themselves, in the style of the old site, and never refer to a module, the book or a case. The exam simulation, the Træning tab and all guessing statistics use these.
+- **754 general questions (the exam pool).** These test the topics themselves, in the style of the old site, and never refer to a module, the book or a case. The exam simulation, the Træning tab and all guessing statistics use these.
 - **252 source-specific questions.** These are about a module's own examples, exercises and cases (92), the book's cases, quotes, models and standards (chapters 1–7: 94), or the Hvedebro case (66). They are background knowledge, so the site shows them under Moduler and Bogen and not in the exam.
 
 `rapport.md` has the breakdown by category, type, source and level.

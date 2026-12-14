@@ -558,17 +558,6 @@ Q: Hvilke fordele har IT asset management ud over sikkerheden? (Vælg alle rigti
 - [ ] Færre systemer skal opdateres
 E: Bogen: der er penge at spare, fordi man undgår dobbeltindkøb og har bedre styr på garantier og kontrakter. Man udnytter simpelthen det, man har, på bedste vis.
 
-### str-046
-type: single
-level: 2
-topic: IT asset management
-Q: Hvad er en CMDB?
-- [x] En database med oplysninger om IT-aktiver, fx ejer og kontrakter
-- [ ] En database over kendte sårbarheder i software, som hackere udnytter
-- [ ] Et register over virksomhedens behandlinger af personoplysninger efter GDPR
-- [ ] En database over sikkerhedshændelser, der er rapporteret til CFCS
-E: En CMDB (configuration management database), fx ServiceNow eller Remedy, gemmer information om aktiver med metadata som ejer, risikovurdering og kontrakter. Det er et tegn på høj modenhed.
-
 ### str-047
 type: single
 level: 2
@@ -644,7 +633,6 @@ Q: Et hospital kommer i en krisesituation. Hvad viser bogens eksempel om priorit
 - [ ] Patientjournalerne lukkes ned for at beskytte fortroligheden
 - [ ] Administrationen prioriteres, så lønningerne kan udbetales
 E: Hændelser, der kan koste menneskeliv, er uacceptable for de fleste. Derfor prioriteres systemer og processer, der har direkte indflydelse på liv, mens fx knæoperationer kan vente.
-
 
 ### str-053
 type: sort

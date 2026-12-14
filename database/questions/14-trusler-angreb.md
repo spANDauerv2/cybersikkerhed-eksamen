@@ -360,20 +360,6 @@ Q: Par begreberne fra et angrebsforløb med beskrivelsen.
 - Exfiltration => Angriberen kopierer data ud af organisationen
 E: Angreb sker ofte i faser. Jo tidligere i forløbet et angreb opdages, jo mindre skade kan det nå at gøre.
 
-### trus-036
-type: sort
-level: 2
-topic: Angrebsforløb
-Q: Sortér faserne i Lockheed Martins cyber kill chain.
-1. Reconnaissance – rekognoscering af målet
-2. Weaponization – angrebet forberedes
-3. Delivery – angrebet leveres, fx via phishing
-4. Exploitation – en sårbarhed udnyttes
-5. Installation – malware installeres
-6. Command and control – angriberen fjernstyrer
-7. Actions on objectives – målet nås, fx datatyveri
-E: Kill chain-modellen viser, at forsvareren har flere chancer for at stoppe angrebet – jo tidligere i kæden, jo bedre.
-
 ### trus-037
 type: single
 level: 2
@@ -593,17 +579,6 @@ Q: Sortér trinene i et typisk spear phishing-angreb.
 E: Spear phishing er målrettet: Angriberen bruger offentlige oplysninger til at gøre mailen troværdig. Awareness, MFA og hurtig rapportering kan bryde kæden på flere af trinene.
 
 // ---------- Modul 10: IT-sikkerhed og angrebstyper (tilføjet december 2026) ----------
-
-### trus-057
-type: single
-level: 1
-topic: De tre M'er
-Q: Ifølge huskereglen om de tre M'er skal tre ting være til stede, for at et angreb lykkes. Hvilke?
-- [x] Motiv, metode og mulighed
-- [ ] Midler, mandskab og motivation
-- [ ] Malware, mål og manipulation
-- [ ] Magt, mod og mistillid
-E: Angriberen skal have et motiv (hvorfor), en metode (hvordan) og en mulighed (adgang eller en sårbarhed). Huskereglen stammer fra Pfleeger m.fl., Security in Computing.
 
 ### trus-058
 type: single

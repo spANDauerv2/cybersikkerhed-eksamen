@@ -204,17 +204,6 @@ Q: Hvordan påvirker organisationens modenhed, hvad sikkerhedsstrategien skal fo
 - [ ] En moden organisation behøver ikke længere at have en sikkerhedsstrategi
 E: Bogen: prioriteringen i Sikkerhedshuset afhænger af modenheden. En mindre moden virksomhed kan med fordel fokusere på politikker og at få sikkerhedsregler ind i onboarding, mens modne organisationer kan gå efter mere avancerede ændringer.
 
-### mod-018
-type: single
-level: 2
-topic: Modenhed og strategi
-Q: Hvilket af følgende er et tegn på høj modenhed inden for asset management?
-- [x] En CMDB med aktiver, ejere, risikovurderinger og kontrakter
-- [ ] Et regneark, som IT-chefen opdaterer, når der er tid til det
-- [ ] En mappe med fakturaer på indkøbt IT-udstyr hos bogholderiet
-- [ ] At hver medarbejder selv holder styr på sit eget udstyr
-E: Bogen nævner, at modenheden er høj der, hvor man har CMDB-systemer (fx ServiceNow) med metadata som ejer, risikovurdering og kontrakter. Andre steder må man starte et sted og tage ét skridt ad gangen.
-
 ### mod-019
 type: single
 level: 3

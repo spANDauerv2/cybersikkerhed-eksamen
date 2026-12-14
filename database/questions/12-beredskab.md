@@ -720,17 +720,6 @@ Q: Par elementerne i en BIA med det spørgsmål, de besvarer.
 - RPO => Hvor meget data målt i tid må gå tabt?
 E: BIA'en kortlægger processer og systemer, vurderer kritikalitet og konsekvenser, fastsætter RTO og RPO, kortlægger afhængigheder og prioriterer, hvad der skal gendannes først.
 
-### ber-062
-type: single
-level: 2
-topic: BIA
-Q: Hvad angiver MAO (Maximum Acceptable Outage) i en BIA?
-- [x] Den længste nedetid, en proces kan tåle
-- [ ] Den mængde data, der højst må gå tabt
-- [ ] Det tidspunkt, hvor backuppen senest er taget
-- [ ] Den maksimale bøde for et brud på NIS2
-E: MAO svarer til MTD: hvor længe en proces kan være nede, før organisationen tager varig skade. RTO skal ligge inden for MAO, og datatabet styres af RPO.
-
 ### ber-063
 type: single
 level: 3

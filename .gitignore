@@ -1,11 +1,11 @@
 # Brugerdata fra serveren – må aldrig i git
-site/data/
+/site/data/
 
 # Genereres af database/build.js (sitets egen kopi ligger i site/public/data/)
-database/dist/
+/database/dist/
 
 # Kursusmateriale og pakker hører ikke til i repositoriet
-Data/
+/Data/
 *.zip
 node_modules/
 .DS_Store

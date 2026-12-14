@@ -344,17 +344,6 @@ Q: Hvad er vigtigt at forstå om linjerne i Three Lines-modellen?
 - [ ] Der skal være én person i hver linje
 E: "Linjerne er roller, ikke afdelinger. I små virksomheder kan 1. og 2. linje ligge hos de samme personer."
 
-### rol-032
-type: single
-level: 2
-topic: De tre forsvarslinjer
-Q: Hvad hed Three Lines-modellen tidligere?
-- [x] Three Lines of Defense
-- [ ] Defence in Depth
-- [ ] Three Pillars of Security
-- [ ] Plan-Do-Check-Act
-E: Modellen kommer fra Institute of Internal Auditors (IIA). Den hed tidligere "Three Lines of Defense" (2013) og blev opdateret til "Three Lines Model" i 2020.
-
 ### rol-033
 type: single
 level: 3
@@ -433,17 +422,6 @@ Q: Hvad er forskellen på "consulted" og "informed" i RACI?
 - [ ] Der er ingen forskel – begge skal godkende det endelige resultat
 E: Consulted skal høres og give input undervejs (tovejs). Informed holdes orienteret, men har ikke indflydelse på opgaven (envejs).
 
-### rol-040
-type: single
-level: 2
-topic: RACI
-Q: Hvad er RASCI?
-- [x] RACI udvidet med S for dem, der støtter udførelsen
-- [ ] RACI udvidet med S for den, der har sikkerhedsansvaret
-- [ ] RACI udvidet med S for dem, der skal underskrive aftalen
-- [ ] RACI udvidet med S for den, der er systemejer
-E: RASCI tilføjer Support: de personer, der støtter udførelsen af opgaven (fx informationssikkerhedskoordinatoren i SikkerDigitals rollemodel).
-
 ### rol-041
 type: single
 level: 3
@@ -465,17 +443,6 @@ Q: DPO'en kommer sent ind i en awareness-kampagne med mange kommentarer og forsi
 - [ ] Kampagnen kunne gennemføres helt uden at involvere DPO'en
 - [ ] Kommunikationschefen kunne have overtaget DPO'ens opgaver
 E: Pointen er, at ingen havde afklaret, hvem der var R, A, C og I. Med en RACI fra start ved alle, hvem der skal høres hvornår – så input kommer i tide i stedet for i sidste øjeblik.
-
-### rol-043
-type: single
-level: 2
-topic: RACI
-Q: Hvor kommer RACI-modellen oprindeligt fra?
-- [x] Projektledelse
-- [ ] Risikostyring
-- [ ] Intern revision
-- [ ] Databeskyttelse
-E: RACI er oprindeligt et projektledelsesværktøj. Bogen bruger den, fordi den er god til at gøre ansvaret tydeligt – både på opgave- og afdelingsniveau.
 
 ### rol-044
 scope: module
