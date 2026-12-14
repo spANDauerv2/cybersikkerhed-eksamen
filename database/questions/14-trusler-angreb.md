@@ -204,17 +204,6 @@ Q: Hvad betyder "dobbelt afpresning" ved ransomware?
 - [ ] Angriberne krypterer både produktionssystemer og backupsystemer
 E: Ved dobbelt afpresning rammer angrebet både tilgængeligheden (kryptering) og fortroligheden (lækage). Derfor hjælper backup alene ikke mod truslen om offentliggørelse.
 
-### trus-021
-type: match
-level: 2
-topic: Malware
-Q: Par malware-typerne med beskrivelsen.
-- Trojansk hest => Et program, der ser legitimt ud, men har skjult skadelig kode
-- Orm (worm) => Spreder sig selv automatisk mellem systemer på netværket
-- Keylogger => Registrerer brugerens tastetryk, fx adgangskoder
-- Rootkit => Skjuler sig dybt i systemet og giver angriberen vedvarende kontrol
-E: Malware er en samlebetegnelse for skadelig software. Typerne adskiller sig ved, hvordan de spreder sig, og hvad de gør.
-
 ### trus-022
 type: single
 level: 1
@@ -484,18 +473,6 @@ Q: Hvilken metode bruges typisk i phishing?
 - [ ] SQL injection
 E: Phishing virker ved at manipulere modtageren – fx med hast, autoritet eller nysgerrighed. Det er social engineering frem for tekniske angreb.
 
-### trus-048
-type: multi
-level: 2
-topic: Malware
-Q: Hvilke af følgende er typer af malware? (Vælg alle rigtige)
-- [x] Orm (worm)
-- [x] Trojansk hest
-- [x] Rootkit
-- [ ] Honeypot
-- [ ] Firewall
-E: Orme, trojanske heste og rootkits er skadelig software. Honeypots og firewalls er forsvarsværktøjer.
-
 ### trus-049
 type: single
 level: 2
@@ -702,16 +679,6 @@ Q: Hvilke sårbarheder er særligt relevante i cloudløsninger? (Vælg alle rigt
 - [ ] At data ligger tæt på virksomhedens egne servere
 - [ ] At cloudtjenester ikke kan tilgås via internettet
 E: I cloud er data og applikationer ikke under organisationens direkte kontrol. Usikre API'er, fejlkonfiguration og angreb på infrastrukturen (IaaS, PaaS, SaaS) er typiske sårbarheder.
-
-### trus-069
-type: match
-level: 1
-topic: Cloudsikkerhed
-Q: Par cloudmodellerne med det, leverandøren stiller til rådighed.
-- IaaS => Infrastruktur, fx servere, lager og netværk
-- PaaS => En platform at udvikle og køre applikationer på
-- SaaS => Færdig software, som brugerne tilgår direkte
-E: Jo mere leverandøren leverer (fra IaaS til SaaS), jo mindre styrer kunden selv – men kunden har stadig ansvaret for sine data og for at konfigurere tjenesten sikkert.
 
 ### trus-070
 type: multi

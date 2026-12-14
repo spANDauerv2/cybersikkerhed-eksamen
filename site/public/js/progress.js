@@ -79,18 +79,20 @@ export function validateAttempt(input, knownIds, now = Date.now()) {
 
 // Tilføjer et valideret forsøg og opdaterer statistikken pr. spørgsmål:
 // stats[id] = [antal besvarelser, antal rigtige, tidspunkt for seneste (ms), seneste rigtig (1/0)].
-// Ubesvarede spørgsmål tæller ikke med i statistikken.
+// I en eksamen tæller et ubesvaret spørgsmål som forkert – som til den rigtige eksamen. (Træning gemmer kun
+// de besvarede spørgsmål.)
 export function applyAttempt(data, attempt, attemptId) {
   data.historik.push({ id: attemptId, ...attempt });
   if (data.historik.length > HISTORY_LIMIT) data.historik.splice(0, data.historik.length - HISTORY_LIMIT);
   const ts = Date.parse(attempt.slut);
   for (const [qid, state] of attempt.svar) {
-    if (state === 2) continue;
+    if (state === 2 && attempt.type !== 'eksamen') continue;
+    const right = state === 1 ? 1 : 0;
     const s = data.stats[qid] || [0, 0, 0, 0];
     s[0] += 1;
-    if (state === 1) s[1] += 1;
+    s[1] += right;
     s[2] = ts;
-    s[3] = state;
+    s[3] = right;
     data.stats[qid] = s;
   }
   data.opdateret = new Date().toISOString();

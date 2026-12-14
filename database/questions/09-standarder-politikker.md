@@ -18,17 +18,6 @@ Q: Hvilke tre "klumper" af fordele ved at arbejde med cybersikkerhed nævner Ind
 - [ ] Lavere skat – sikkerhedsinvesteringer giver særlige fradrag
 E: Malene Stidsen (Industriens Fond) nævner effektivitet, tillid og bundlinje. Lovkrav og tilsyn forsvinder ikke, og der er ikke særlige skattefordele.
 
-### std-002
-type: single
-level: 2
-topic: Konkurrencefordele
-Q: Hvad sker der typisk, hvis man vælger en standard hurtigt og "hovedløst" går efter flueben i hver tjekboks?
-- [x] Projektet bliver en dødssejler uden reel effekt
-- [ ] Virksomheden bliver certificeret for hurtigt
-- [ ] Standarden bliver for billig at implementere
-- [ ] Medarbejderne lærer standarden for godt
-E: Uden grundigt benarbejde – forstå lovgivningen og bryde arbejdet ned i prioriterede dele – bliver det en "dødssejler" uden effekt. Forstår man derimod, hvorfor man har valgt en standard, kan det også kommunikeres.
-
 ### std-003
 type: multi
 level: 2

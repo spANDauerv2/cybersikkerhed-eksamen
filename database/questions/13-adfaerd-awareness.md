@@ -30,28 +30,6 @@ Q: Sarah Aalborg (CISO i Tivoli) siger i bogen, at alle risici skyldes menneskel
 - [ ] Nogen uden for organisationen har ansvaret for et vellykket angreb
 E: Eksempler: man klikker på et link eller forlader en ulåst computer (gør noget), eller man glemmer at patche, kryptere eller rapportere phishing (undlader noget). Derfor skal man arbejde med adfærd og kultur.
 
-### adf-003
-type: single
-level: 2
-topic: Menneskelige fejl
-Q: Hvad er en bedre tilgang end blot at "hælde mere information" på medarbejderne?
-- [x] At se på de strukturer og systemer, der får os til at begå fejl
-- [ ] At straffe de medarbejdere, der begår fejl, så andre lærer af det
-- [ ] At give medarbejderne færre rettigheder, så de ikke kan begå fejl
-- [ ] At sende flere og længere e-læringskurser ud hvert eneste kvartal
-E: Bogen flugter med et syn på adfærd, hvor man i højere grad beskæftiger sig med strukturerne omkring os og designet af systemerne – i stedet for blot at give mere information.
-
-### adf-004
-type: single
-level: 3
-topic: Menneskelige fejl
-Q: Medarbejderne i en virksomhed installerer en "mouse jiggler", så skærmen aldrig låser automatisk. Hvad illustrerer det?
-- [x] At tekniske tiltag skal suppleres med træning og forståelse for adfærd
-- [ ] At automatisk skærmlås bør fjernes, fordi den ikke virker i praksis
-- [ ] At medarbejdere, der omgår sikkerheden, bør afskediges med det samme
-- [ ] At skærmlåsen bør sættes til at aktivere sig efter et kortere tidsrum
-E: Den tekniske løsning blev omgået, så computeren stod ulåst hen. Det er ikke nok med indstillinger – medarbejderne skal forstå hvorfor, og løsningerne skal give mening for dem.
-
 ### adf-005
 scope: book
 ref: K7
@@ -245,17 +223,6 @@ Q: Hvilken fejl ser bogen ofte, når organisationer arbejder med adfærd?
 - [ ] Man inddrager for mange medarbejdere i analysen af adfærden
 - [ ] Man vælger løsninger, der er for sjove og for lidt alvorlige
 E: Det er naturligt at ville handle, men uden at forstå udfordringen til bunds finder man sjældent den rigtige løsning – "for en hammer ligner alt et søm".
-
-### adf-022
-type: single
-level: 2
-topic: SD-modellen
-Q: Hvad er pointen med udtrykket "for en hammer ligner alt et søm", når man arbejder med adfærd?
-- [x] Vi løser problemer med de værktøjer, vi selv har ved hånden
-- [ ] Tekniske løsninger virker bedre end kampagner og uddannelse
-- [ ] Man bør starte med de billigste og enkleste værktøjer
-- [ ] Sikkerhedsfolk bør undgå at bruge tekniske løsninger overhovedet
-E: Teknikere foreslår ofte tekniske tiltag, kommunikationsfolk kampagner. Det ene er ikke mere rigtigt end det andet – det handler om at vide, hvornår hvilket værktøj passer.
 
 ### adf-023
 scope: book

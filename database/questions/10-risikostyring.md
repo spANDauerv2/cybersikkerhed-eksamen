@@ -642,17 +642,6 @@ Q: Hvad er en risikoejers (risk owner) hovedansvar?
 - [ ] At gennemføre awareness-kampagner for medarbejderne
 E: Risikoejeren har ansvaret for, at risikoen bliver behandlet og fulgt op – men behøver ikke selv at udføre de tekniske ændringer.
 
-### risk-056
-type: single
-level: 2
-topic: Rapportering
-Q: Hvad kaldes problemet, når en risiko bliver præsenteret grøn for ledelsen, selvom den i virkeligheden er rød?
-- [x] Vandmelonudfordringen
-- [ ] Papirtigerproblemet
-- [ ] Silo-effekten
-- [ ] Tjekboks-fælden
-E: Jo tættere på topledelsen, jo flere har været inde over vurderingen ("så slemt er det heller ikke"). Risikoen bliver grøn udenpå, men er rød indeni – en vandmelon.
-
 ### risk-057
 type: single
 level: 2
@@ -721,7 +710,6 @@ Q: Hvad betyder det at mitigere en risiko?
 - [ ] At overføre risikoen til en tredjepart via kontrakt
 - [ ] At dokumentere risikoen i risikoregistret
 E: Mitigering er risikoreduktion: tiltag, der gør hændelsen mindre sandsynlig og/eller mindre skadelig.
-
 
 ### risk-063
 type: sort

@@ -136,18 +136,6 @@ Q: Hvad er forskellen på væsentlige og vigtige enheder i NIS2?
 - [ ] Kun væsentlige enheder skal have en risikovurdering
 E: Bogen: "Væsentlige og vigtige enheder skal leve op til de samme krav, men der er forskel på tilsyn og bødestørrelser."
 
-### lov-013
-type: multi
-level: 2
-topic: NIS2
-Q: Hvilke sektorer er nye i NIS2 i forhold til det oprindelige NIS-direktiv? (Vælg alle rigtige)
-- [x] Fødevarer
-- [x] Offentlig administration
-- [x] Post- og pakkeservice
-- [ ] Energiforsyning
-- [ ] Bank og finansmarked
-E: Energi, transport, vand, sundhed, digital infrastruktur, digitale serviceudbydere samt bank og finans var allerede med i NIS. NIS2 tilføjer bl.a. fødevarer, offentlig administration, post- og pakkeservice, spildevand og affald, rummet og fremstilling af kritiske produkter.
-
 ### lov-014
 type: single
 level: 2
@@ -272,17 +260,6 @@ Q: Hvilke af følgende er blandt NIS2-lovens ti minimumskrav til foranstaltninge
 - [ ] Certificering efter ISO 27001
 - [ ] Ansættelse af en fuldtids-CISO
 E: De ti krav omfatter bl.a. politikker for risikoanalyse, hændelseshåndtering, driftskontinuitet, forsyningskædesikkerhed, sikker udvikling og sårbarhedshåndtering, effektivitetsvurdering, cyberhygiejne og uddannelse, kryptografi, personalesikkerhed/adgangskontrol/aktiver samt MFA og sikret kommunikation. Certificering og en bestemt titel kræves ikke.
-
-### lov-025
-type: single
-level: 2
-topic: NIS2-loven og SAMSIK
-Q: Hvad betyder det, at NIS2-loven bygger på en "all hazards"-tilgang?
-- [x] Risikostyringen skal omfatte alle farer – fejl, natur og angreb
-- [ ] Alle virksomheder i EU skal følge loven uanset størrelse og sektor
-- [ ] Alle risici skal elimineres, før systemerne må sættes i drift
-- [ ] Alle hændelser skal rapporteres til myndighederne uanset størrelse
-E: SAMSIK-vejledningen: enheden skal tage højde for alle trusler og sårbarheder – tekniske og menneskelige fejl, miljøpåvirkninger som skybrud og bevidste handlinger som cyberangreb.
 
 ### lov-026
 scope: module
@@ -674,19 +651,6 @@ Q: Hvem fører kontrol med DORA i Danmark?
 - [ ] Erhvervsstyrelsen
 E: Finanstilsynet fører kontrol med DORA. Forordningen har virkning fra 17. januar 2025.
 
-### lov-065
-type: multi
-level: 2
-topic: DORA
-Q: Hvilke områder stiller DORA krav til? (Vælg alle rigtige)
-- [x] Styring af IKT-risici
-- [x] Rapportering af større IT-hændelser
-- [x] Test af digital modstandsdygtighed
-- [x] Styring af risici hos tredjepartsleverandører
-- [ ] Indhentning af samtykke fra bankkunder
-- [ ] Certificering efter ISO 27001
-E: DORA's søjler omfatter IKT-risikostyring, hændelsesrapportering, test af modstandsdygtighed (fx TLPT), tredjepartsrisici og informationsdeling om trusler. Samtykke er GDPR, og certificering kræves ikke.
-
 ### lov-066
 type: single
 level: 2
@@ -730,28 +694,6 @@ Q: Hvad er AI Act?
 - [ ] En del af GDPR, der handler om automatiske afgørelser og profilering
 - [ ] Et amerikansk rammeværk for sikker udvikling af AI-systemer
 E: AI Act er EU's lovgivning om kunstig intelligens – det første bindende rammeværk med fokus på etiske og sikre AI-systemer på det europæiske marked.
-
-### lov-070
-type: match
-level: 2
-topic: AI Act
-Q: Par AI Act'ens risikoniveauer med et eksempel.
-- Minimal eller ingen risiko => Spamfiltre
-- Begrænset risiko (krav om gennemsigtighed) => Chatbots
-- Høj risiko => AI i legetøj, fly eller medicinsk udstyr
-- Uacceptabel risiko => Systemer, der skal tages ud af brug
-E: AI Act er risikobaseret: kravene stiger med risikoen, og systemer med uacceptabel risiko bliver forbudt.
-
-### lov-071
-type: single
-level: 2
-topic: AI Act
-Q: Hvad sker der med AI-systemer, der vurderes at have "uacceptabel risiko"?
-- [x] De forbydes og skal være udfaset senest 6 måneder efter ikrafttræden
-- [ ] De må bruges, hvis brugerne informeres tydeligt om risikoen
-- [ ] De skal registreres hos Datatilsynet og revideres hvert år
-- [ ] De må kun bruges af offentlige myndigheder med en særlig tilladelse
-E: Systemer med uacceptabel risiko er ulovlige og skulle udfases senest seks måneder efter, at AI Act trådte i kraft.
 
 ### lov-072
 type: multi

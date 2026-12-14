@@ -503,7 +503,7 @@ export function renderResults({ root, bank, outcome, saved, onRetry, onHome, hom
   const total = items.length;
   const correct = items.filter((it) => it.correct).length;
   const blank = items.filter((it) => !it.answered).length;
-  const wrong = total - correct - blank;
+  const wrong = total - correct; // ubesvarede tæller som forkerte
   const pct = percent(correct, total);
 
   const ring = el('div', { class: 'score-ring' }, el('div', { class: 'score-ring-inner' },
@@ -525,7 +525,7 @@ export function renderResults({ root, bank, outcome, saved, onRetry, onHome, hom
       el('div', { class: 'score-breakdown' },
         chip('good', correct, 'Rigtige'),
         chip('bad', wrong, 'Forkerte'),
-        chip('muted', blank, 'Ubesvaret'),
+        chip('muted', blank, 'Heraf ubesvaret'),
         chip('', session.practice ? formatDuration(seconds) : formatClock(seconds), 'Tid brugt'))),
     el('p', { class: 'assessment', text: `${correct} af ${total} rigtige. ${assessment(pct)}` }),
     notes.map((text) => el('p', { class: 'note', text })),
