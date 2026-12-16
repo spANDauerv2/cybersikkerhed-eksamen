@@ -80,7 +80,8 @@ const MODULE_BY_ID = new Map(MODULES.map((m) => [m.id, m]));
 const CHAPTER_BY_ID = new Map(CHAPTERS.map((c) => [c.id, c]));
 const CASE_BY_ID = new Map(CASES.map((c) => [c.id, c]));
 
-const TYPES = ['single', 'multi', 'sort', 'match'];
+const TYPES = ['single', 'multi', 'sort', 'match', 'tf'];
+const TF_OPTIONS = ['Sand', 'Falsk'];
 // exam = generelt spørgsmål (eksamenspuljen); module/book/case = henviser til et bestemt modul, bogkapitel eller case.
 const SCOPES = ['exam', 'module', 'book', 'case'];
 const META_KEYS = ['type', 'level', 'topic', 'area', 'tags', 'scope', 'ref'];
@@ -130,7 +131,7 @@ function parseFile(file) {
     if (line.startsWith('### ')) {
       finish();
       q = { id: line.slice(4).trim(), file: name, line: lineNo, meta: {}, question: '', explanation: '',
-        options: [], items: [], pairs: [] };
+        options: [], items: [], pairs: [], tf: null };
       state = 'meta';
       return;
     }
@@ -146,6 +147,12 @@ function parseFile(file) {
     if (line.startsWith('Q:')) {
       q.question = line.slice(2).trim();
       state = 'question';
+      return;
+    }
+    // Sand/falsk: "A: sand" eller "A: falsk".
+    if (line.startsWith('A:')) {
+      q.tf = line.slice(2).trim().toLowerCase();
+      state = 'answers';
       return;
     }
     if (line.startsWith('E:')) {
@@ -283,7 +290,7 @@ function buildQuestion(raw, defaults) {
 
   const out = {
     id: raw.id,
-    type: type === 'sort' ? 'sort' : type === 'match' ? 'match' : 'mcq',
+    type: type === 'sort' || type === 'match' || type === 'tf' ? type : 'mcq',
     area: meta.area,
     scope,
     ref: scope === 'exam' ? null : ref,
@@ -306,7 +313,15 @@ function buildQuestion(raw, defaults) {
       msg: `eksamensspørgsmål henviser til "${hit}" – omskriv det generelt eller giv det scope module/book/case` });
   }
 
-  if (type === 'single' || type === 'multi') {
+  if (type !== 'tf' && raw.tf !== null) err('"A:" bruges kun i sand/falsk-spørgsmål (type: tf)');
+  if (type === 'tf') {
+    if (raw.options.length || raw.items.length || raw.pairs.length) err('sand/falsk-spørgsmål har kun et udsagn (Q:) og "A: sand" eller "A: falsk"');
+    if (raw.tf !== 'sand' && raw.tf !== 'falsk') err('sand/falsk-spørgsmål skal have "A: sand" eller "A: falsk"');
+    if (/\?\s*$/.test(raw.question)) err('sand/falsk-spørgsmål skal være et udsagn, ikke et spørgsmål');
+    // Svarmulighederne står altid i samme rækkefølge: Sand, Falsk.
+    out.options = TF_OPTIONS.slice();
+    out.correct = [raw.tf === 'falsk' ? 1 : 0];
+  } else if (type === 'single' || type === 'multi') {
     if (raw.items.length || raw.pairs.length) err('MC-spørgsmål må kun have "- [x]/- [ ]" svarmuligheder');
     if (raw.options.length < 3) err('MC-spørgsmål skal have mindst 3 svarmuligheder');
     const nCorrect = raw.options.filter((o) => o.correct).length;
@@ -445,16 +460,17 @@ function writeReport(bank, scores, examScores, oldScores) {
   L.push(`**${bank.length} spørgsmål** · ${count(exam)} i eksamenspuljen · ${errors.length} fejl · ${warnings.length} advarsler`, '');
 
   L.push('## Eksamenspuljen (generelle spørgsmål)', '');
-  L.push('| Kategori | Enkelt-svar | Flere svar | Sortering | Par | I alt |', '|---|---:|---:|---:|---:|---:|');
+  L.push('| Kategori | Enkelt-svar | Flere svar | Sortering | Par | Sand/falsk | I alt |', '|---|---:|---:|---:|---:|---:|---:|');
   for (const a of AREAS) {
     const inArea = (q) => exam(q) && q.area === a.id;
     if (!count(inArea)) continue;
     L.push(`| ${a.name} | ${count((q) => inArea(q) && q.type === 'mcq' && !q.multi)} | ` +
       `${count((q) => inArea(q) && q.multi)} | ${count((q) => inArea(q) && q.type === 'sort')} | ` +
-      `${count((q) => inArea(q) && q.type === 'match')} | ${count(inArea)} |`);
+      `${count((q) => inArea(q) && q.type === 'match')} | ${count((q) => inArea(q) && q.type === 'tf')} | ${count(inArea)} |`);
   }
   L.push(`| **I alt** | ${count((q) => exam(q) && q.type === 'mcq' && !q.multi)} | ${count((q) => exam(q) && q.multi)} | ` +
-    `${count((q) => exam(q) && q.type === 'sort')} | ${count((q) => exam(q) && q.type === 'match')} | ${count(exam)} |`, '');
+    `${count((q) => exam(q) && q.type === 'sort')} | ${count((q) => exam(q) && q.type === 'match')} | ` +
+    `${count((q) => exam(q) && q.type === 'tf')} | ${count(exam)} |`, '');
 
   L.push('## Kildespecifikke spørgsmål (moduler, bogen og casen)', '');
   L.push('| Kilde | Spørgsmål |', '|---|---:|');
@@ -545,6 +561,14 @@ function main() {
   console.log(`Gætte-test, eksamenspuljen (n=${examScores.n}): ${summary(examScores)}`);
   console.log(`Gætte-test, hele banken (n=${scores.n}): ${summary(scores)}`);
   if (oldScores) console.log(`Gammelt site (n=${oldScores.n}): ${summary(oldScores)}`);
+  // Sand/falsk: fordelingen bør være tæt på 50/50, og ord som "altid/aldrig/kun" må ikke afsløre svaret.
+  const tf = examPool.filter((q) => q.type === 'tf');
+  if (tf.length) {
+    const share = (list) => (list.length ? list.filter((q) => q.correct[0] === 0).length / list.length : 0);
+    const absolute = tf.filter((q) => hasWord(q.question, ABSOLUTE_WORDS));
+    console.log(`Sand/falsk i eksamenspuljen: ${tf.length} udsagn, ${pct(share(tf))} sande · ` +
+      `med "altid/aldrig/kun…": ${absolute.length} udsagn, ${pct(share(absolute))} sande`);
+  }
   if (errors.length) {
     console.log('\nFEJL:\n' + errors.map((e) => '  ' + e).join('\n'));
     if (!CHECK_ONLY) console.log('Der er ikke skrevet nogen filer, fordi der er fejl.');

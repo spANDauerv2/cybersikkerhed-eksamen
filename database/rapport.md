@@ -1,30 +1,30 @@
 # Valideringsrapport – spørgsmålsdatabase
 
-Genereret: 2026-12-14 16:28 UTC
+Genereret: 2026-12-16 18:29 UTC
 
-**993 spørgsmål** · 741 i eksamenspuljen · 0 fejl · 0 advarsler
+**1071 spørgsmål** · 819 i eksamenspuljen · 0 fejl · 0 advarsler
 
 ## Eksamenspuljen (generelle spørgsmål)
 
-| Kategori | Enkelt-svar | Flere svar | Sortering | Par | I alt |
-|---|---:|---:|---:|---:|---:|
-| Grundbegreber i cybersikkerhed | 49 | 6 | 3 | 8 | 66 |
-| Forretningsforståelse og BMC | 23 | 2 | 1 | 6 | 32 |
-| Processer, værdikæde og procesøkonomi | 37 | 6 | 2 | 4 | 49 |
-| Organisation og sikkerhedens placering | 44 | 5 | 1 | 5 | 55 |
-| Økonomi, businesscase og ROSI | 32 | 7 | 2 | 0 | 41 |
-| Roller og ansvar | 44 | 3 | 0 | 7 | 54 |
-| Lovgivning: NIS2, GDPR, DORA og AI Act | 56 | 5 | 2 | 6 | 69 |
-| Strategi og prioritering | 17 | 3 | 1 | 1 | 22 |
-| Standarder, ISMS og politikker | 37 | 11 | 6 | 7 | 61 |
-| Risikostyring | 41 | 11 | 3 | 6 | 61 |
-| Leverandørstyring og forsyningskæde | 25 | 10 | 1 | 2 | 38 |
-| IT-beredskab og forretningskontinuitet | 33 | 9 | 2 | 3 | 47 |
-| Adfærd og awareness | 14 | 0 | 1 | 0 | 15 |
-| Trusler og angrebstyper | 42 | 7 | 4 | 7 | 60 |
-| Modenhedsanalyse | 21 | 6 | 3 | 3 | 33 |
-| Projektmodeller og forandringsledelse | 25 | 8 | 3 | 2 | 38 |
-| **I alt** | 540 | 99 | 35 | 67 | 741 |
+| Kategori | Enkelt-svar | Flere svar | Sortering | Par | Sand/falsk | I alt |
+|---|---:|---:|---:|---:|---:|---:|
+| Grundbegreber i cybersikkerhed | 49 | 6 | 3 | 8 | 6 | 72 |
+| Forretningsforståelse og BMC | 23 | 2 | 1 | 6 | 3 | 35 |
+| Processer, værdikæde og procesøkonomi | 37 | 6 | 2 | 4 | 4 | 53 |
+| Organisation og sikkerhedens placering | 44 | 5 | 1 | 5 | 2 | 57 |
+| Økonomi, businesscase og ROSI | 32 | 7 | 2 | 0 | 4 | 45 |
+| Roller og ansvar | 44 | 3 | 0 | 7 | 2 | 56 |
+| Lovgivning: NIS2, GDPR, DORA og AI Act | 56 | 5 | 2 | 6 | 6 | 75 |
+| Strategi og prioritering | 17 | 3 | 1 | 1 | 4 | 26 |
+| Standarder, ISMS og politikker | 37 | 11 | 6 | 7 | 4 | 65 |
+| Risikostyring | 41 | 11 | 3 | 6 | 6 | 67 |
+| Leverandørstyring og forsyningskæde | 25 | 10 | 1 | 2 | 5 | 43 |
+| IT-beredskab og forretningskontinuitet | 33 | 9 | 2 | 3 | 3 | 50 |
+| Adfærd og awareness | 14 | 0 | 1 | 0 | 5 | 20 |
+| Trusler og angrebstyper | 42 | 7 | 4 | 7 | 6 | 66 |
+| Modenhedsanalyse | 21 | 6 | 3 | 3 | 5 | 38 |
+| Projektmodeller og forandringsledelse | 31 | 11 | 3 | 2 | 4 | 51 |
+| **I alt** | 546 | 102 | 35 | 67 | 69 | 819 |
 
 ## Kildespecifikke spørgsmål (moduler, bogen og casen)
 
@@ -55,7 +55,7 @@ Genereret: 2026-12-14 16:28 UTC
 | Bogen kap. 7 · Cybersikkerhed og adfærdsdesign | 19 |
 | Case · Hvedebro Maskinfabrik | 66 |
 
-Niveauer i hele banken: 1 (begreber) = 195, 2 (forståelse) = 631, 3 (anvendelse/case/beregning) = 167
+Niveauer i hele banken: 1 (begreber) = 197, 2 (forståelse) = 704, 3 (anvendelse/case/beregning) = 170
 
 ## Kan svarene gættes uden at kunne stoffet?
 
@@ -64,23 +64,23 @@ Forventet score på enkelt-svar-spørgsmål, hvis man bruger en "testteknik" i s
 | Strategi | Eksamenspuljen | Hele banken |
 |---|---:|---:|
 | Ren tilfældighed (gæt) | 25.0 % | 25.0 % |
-| Vælg altid det længste svar | 24.1 % | 26.3 % |
-| Vælg altid det korteste svar | 26.8 % | 25.3 % |
-| Vælg svaret med flest ord fra spørgsmålet | 24.2 % | 24.0 % |
+| Vælg altid det længste svar | 24.2 % | 26.3 % |
+| Vælg altid det korteste svar | 26.7 % | 25.2 % |
+| Vælg svaret med flest ord fra spørgsmålet | 24.3 % | 24.1 % |
 | Undgå svar med "altid/aldrig/kun…" | 25.8 % | 25.7 % |
-| Bedste faste længde-rang (længst/næstlængst/…/kortest) | 26.8 % | 26.1 % |
-| Andel hvor rigtigt svar er (delt) længst | 30.0 % | 33.2 % |
+| Bedste faste længde-rang (længst/næstlængst/…/kortest) | 26.7 % | 26.2 % |
+| Andel hvor rigtigt svar er (delt) længst | 30.2 % | 33.3 % |
 
-Grundlag: eksamenspuljen 540, hele banken 720 enkelt-svar-spørgsmål.
+Grundlag: eksamenspuljen 546, hele banken 726 enkelt-svar-spørgsmål.
 
 Hvor ofte det rigtige svar har en given længde-rang (kun spørgsmål med 4 svarmuligheder; ideelt 25 % hver):
 
 | Rang | Eksamenspuljen | Hele banken |
 |---|---:|---:|
-| Længst | 23.9 % | 26.1 % |
-| Næstlængst | 25.6 % | 25.1 % |
-| Tredjelængst | 23.8 % | 23.6 % |
-| Kortest | 26.8 % | 25.2 % |
+| Længst | 24.0 % | 26.2 % |
+| Næstlængst | 25.6 % | 25.2 % |
+| Tredjelængst | 23.7 % | 23.5 % |
+| Kortest | 26.7 % | 25.1 % |
 
 ## Fejl
 

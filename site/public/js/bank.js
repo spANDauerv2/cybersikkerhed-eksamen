@@ -6,19 +6,21 @@ export const TYPE_LABELS = {
   multi: 'Flere rigtige svar',
   sort: 'Sortering',
   match: 'Par',
+  tf: 'Sand/falsk',
 };
 
-// Eksamensformatet: multiple choice i forskellige varianter (ét svar, flere svar) plus sorterings- og
-// paropgaver, på tid. Den store eksamen svarer til den rigtige eksamen på 2 timer.
-// Paropgaverne fylder det samme i eksamen som i eksamenspuljen (ca. 9 %).
+// Eksamensformatet: multiple choice i forskellige varianter (ét svar, flere svar) plus sorterings-, par- og
+// sand/falsk-opgaver, på tid. Den store eksamen svarer til den rigtige eksamen på 2 timer.
+// Paropgaverne fylder det samme i eksamen som i eksamenspuljen (ca. 9 %). Sand/falsk fylder det samme som par.
 export const EXAM_FORMATS = [
   {
     id: 'stor',
     title: 'Stor eksamen – 130 spørgsmål',
-    description: 'Som den rigtige eksamen: 2 timer med multiple choice i forskellige varianter – ét rigtigt svar, flere rigtige svar, sortering og par.',
+    description: 'Som den rigtige eksamen: 2 timer med multiple choice i forskellige varianter – ét rigtigt svar, flere rigtige svar, sortering, par og sand/falsk.',
     total: 130,
     sortShare: 18 / 130,
     matchShare: 12 / 130,
+    tfShare: 12 / 130,
     seconds: 2 * 60 * 60,
   },
   {
@@ -28,6 +30,7 @@ export const EXAM_FORMATS = [
     total: 50,
     sortShare: 18 / 130,
     matchShare: 12 / 130,
+    tfShare: 12 / 130,
     seconds: 45 * 60,
   },
 ];
@@ -97,10 +100,13 @@ export function pickExam(bank, format) {
   const mcq = ofType('mcq');
   const sort = ofType('sort');
   const match = ofType('match');
+  const tf = ofType('tf');
   const nSort = Math.min(sort.length, Math.round(format.total * format.sortShare));
   const nMatch = Math.min(match.length, Math.round(format.total * (format.matchShare || 0)));
-  const nMcq = Math.min(mcq.length, format.total - nSort - nMatch);
-  return shuffle([...balancedPick(mcq, nMcq), ...balancedPick(sort, nSort), ...balancedPick(match, nMatch)]);
+  const nTf = Math.min(tf.length, Math.round(format.total * (format.tfShare || 0)));
+  const nMcq = Math.min(mcq.length, format.total - nSort - nMatch - nTf);
+  return shuffle([...balancedPick(mcq, nMcq), ...balancedPick(sort, nSort), ...balancedPick(match, nMatch),
+    ...balancedPick(tf, nTf)]);
 }
 
 // Spørgsmål til et modul, et bogkapitel eller casen. Med "general" kommer også de generelle

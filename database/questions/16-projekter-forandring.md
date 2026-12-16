@@ -527,3 +527,110 @@ Q: I hjemmeopgaven om COMTEK ville ledelsen have en detaljeret plan for det næs
 - [ ] Fungerende software frem for omfattende dokumentation
 - [ ] Samarbejde med kunden frem for kontraktforhandling
 E: COMTEK's øvrige problemer var konstant skiftende krav uden prioritering, test til sidst, kommunikation via e-mail uden brugerfeedback og overbebyrdede medarbejdere.
+
+// ---------- Agil udvikling (genindsat 2026-12-16: agil er undervist i M16 ifølge underviserens begrebskort) ----------
+
+### prj-007
+type: single
+level: 1
+topic: Agil udvikling
+Q: Hvad kendetegner agil projektstyring?
+- [x] Iterativ udvikling i korte forløb med løbende feedback
+- [ ] En detaljeret plan, der fastlægges helt fra starten
+- [ ] Faste faser, der godkendes, før den næste begynder
+- [ ] Fokus på omfattende dokumentation før al udvikling
+E: Agile metoder leverer i små, hyppige trin, inddrager kunden løbende og tilpasser sig ændringer – i modsætning til vandfaldets faste plan.
+
+### prj-008
+type: multi
+level: 2
+topic: Agil udvikling
+Q: Hvilke af følgende er værdier fra det agile manifest? (Vælg alle rigtige)
+- [x] Individer og samspil frem for processer og værktøjer
+- [x] Fungerende software frem for omfattende dokumentation
+- [x] At reagere på forandring frem for at følge en plan
+- [ ] Kontraktforhandling frem for samarbejde med kunden
+- [ ] Detaljeret planlægning frem for løbende tilpasning
+E: Manifestets fire værdier er individer og samspil, fungerende software, samarbejde med kunden og at reagere på forandring. De to forkerte vender værdierne om.
+
+### prj-010
+type: single
+level: 1
+topic: Agil udvikling
+Q: Hvad er et sprint i agil udvikling?
+- [x] En kort cyklus på 1–4 uger, der leverer en del af løsningen
+- [ ] Et kort dagligt møde, hvor teamet koordinerer fremskridt
+- [ ] En samlet liste over de krav og opgaver, løsningen skal opfylde
+- [ ] Den sidste fase i projektet, hvor løsningen overgår til drift
+E: Agil udvikling sker i korte iterationer (sprints) med løbende leverancer af funktionalitet. Det daglige møde er stand-up-mødet, og listen over krav og opgaver er backloggen.
+
+### prj-012
+type: single
+level: 3
+topic: Sikkerhed i projekter
+Q: Hvordan sikrer man bedst, at sikkerhed ikke bliver glemt i et agilt projekt?
+- [x] Sikkerhedskrav skrives ind i backloggen og testes i hvert sprint
+- [ ] Sikkerheden testes samlet én gang, når hele projektet er færdigt
+- [ ] Sikkerheden overlades til IT-drift, når systemet er sat i drift
+- [ ] Sikkerheden tages op igen, hvis kunden selv efterspørger den
+E: I agile projekter skal sikkerhed være en del af arbejdet i hvert sprint – som krav i backloggen og med kontinuerlig test. Det er "security by design" i praksis.
+
+### prj-036
+type: single
+level: 2
+topic: Projektmodeller
+Q: Hvad er en hybrid projektmodel?
+- [x] En kombination af fx vandfald til styring og agile metoder til udvikling
+- [ ] En model, der kun bruges i projekter med både private og offentlige parter
+- [ ] En model, hvor projektet skifter projektleder halvvejs i forløbet
+- [ ] En model, der kombinerer projektledelse med en ISO 27001-certificering
+E: Mange organisationer kombinerer modeller – fx en faseopdelt styring (beslutningspunkter, businesscase) med agil udvikling i sprints.
+
+
+// ---------- Modul 16 og 17: projekter og forandringsledelse (tilføjet december 2026) ----------
+
+### prj-049
+type: single
+level: 2
+topic: Projekttrekanten
+Q: Hvordan forholder vandfald og agil sig til projekttrekanten?
+- [x] I vandfald ligger scope fast, i agil ligger tid og pris fast
+- [ ] I vandfald ligger tid og pris fast, i agil ligger scope fast
+- [ ] I begge modeller ligger både scope, tid og pris fast
+- [ ] I begge modeller er både scope, tid og pris fleksible
+E: I vandfald fastlægges scope fra start, og tid og pris tilpasses. I agil udvikling er tid og pris låst, mens indholdet (scope) prioriteres løbende.
+
+### prj-051
+type: multi
+level: 2
+topic: Vandfald og agil
+Q: Hvilke af følgende er fordele ved den agile model? (Vælg alle rigtige)
+- [x] Hurtig levering af delfunktionalitet
+- [x] Det er let at tilpasse sig ændrede krav
+- [x] Bedre inddragelse af kunden og løbende feedback
+- [ ] Det er let at forudsige de endelige omkostninger
+- [ ] Der laves mere dokumentation end i vandfald
+E: Ulemperne ved agil er netop, at omkostninger, tidsforbrug og den endelige løsning er svære at forudsige, at kunden skal deltage meget, og at der laves mindre dokumentation.
+
+### prj-054
+type: single
+level: 3
+topic: Valg af projektmodel
+Q: Et team skal udvikle et nyt kundehåndteringssystem, hvor brugernes behov først bliver klare undervejs. Hvilken tilgang passer bedst?
+- [x] En agil tilgang med korte sprints og løbende feedback
+- [ ] En vandfaldsmodel med en fast kravspecifikation fra start
+- [ ] En model, hvor kravene fastlåses, før designet begynder
+- [ ] En model, hvor testen først sker, når det hele er udviklet
+E: Når kravene er usikre, giver agil udvikling mulighed for at levere i små dele og tilpasse løsningen efter brugernes feedback. Mange projekter bruger også en hybrid.
+
+### prj-055
+type: multi
+level: 3
+topic: Agile principper
+Q: Et agilt team tester først til sidst, kommunikerer mest via e-mail og får sjældent feedback fra brugerne. Hvilke agile principper bliver ikke fulgt? (Vælg alle rigtige)
+- [x] Hyppig levering af fungerende software
+- [x] Daglig dialog ansigt til ansigt
+- [x] Tæt samarbejde med kunder og brugere
+- [ ] Omfattende dokumentation før udvikling
+- [ ] En fast plan for hele det kommende år
+E: De agile principper lægger vægt på hyppige leverancer, kontinuerlig test, samtale ansigt til ansigt og tæt samarbejde med kunden. Omfattende forhåndsdokumentation og en fast årsplan er ikke agile principper.

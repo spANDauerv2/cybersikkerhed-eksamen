@@ -2,9 +2,9 @@
 
 Practice questions for the exam in *Forretningsforståelse* (Professionsbachelor i cybersikkerhed, Erhvervsakademi Aarhus). The questions are in Danish. They were written from the course material in `../Data`: the slides for all modules (1–7, 8A, 8B, 9, 10 and 13–17), the teachers' multiple-choice sets, the Hvedebro case and the module cases, the guides in the supplementary material (SAMSIK, CFCS, Digitaliseringsstyrelsen), the Datatilsynet leaflet, the curriculum and the textbook *Cybersikkerhed – helt sikkert!* (Boman & Dirac, 2024). The website in `../site` uses them.
 
-The bank has **993 questions**: 720 single-answer, 124 multiple-answer, 59 ordering and 90 matching. They are split into two kinds:
+The bank has **1071 questions**: 726 single-answer, 127 multiple-answer, 59 ordering, 90 matching and 69 true/false. They are split into two kinds:
 
-- **741 general questions (the exam pool).** These test the topics themselves, in the style of the old site, and never refer to a module, the book or a case. The exam simulation, the Træning tab and all guessing statistics use these.
+- **819 general questions (the exam pool).** These test the topics themselves, in the style of the old site, and never refer to a module, the book or a case. The exam simulation, the Træning tab and all guessing statistics use these.
 - **252 source-specific questions.** These are about a module's own examples, exercises and cases (92), the book's cases, quotes, models and standards (chapters 1–7: 94), or the Hvedebro case (66). They are background knowledge, so the site shows them under Moduler and Bogen and not in the exam.
 
 `rapport.md` has the breakdown by category, type, source and level.
@@ -65,7 +65,7 @@ Q: Sortér etagerne i bogens Sikkerhedshus …
 
   | Key | Meaning |
   |---|---|
-  | `type` | `single`, `multi`, `sort` or `match` |
+  | `type` | `single`, `multi`, `sort`, `match` or `tf` (true/false) |
   | `level` | 1 for concepts, 2 for understanding, 3 for application (case questions and calculations) |
   | `topic` | Free text |
   | `area` | One of the categories in `AREAS` at the top of `build.js` |
@@ -86,6 +86,7 @@ The answer lines depend on the type:
 | `multi` | `- [x] …` / `- [ ] …` | At least 2 correct and at least 1 wrong. Add "(Vælg alle rigtige)" to the question. |
 | `sort` | `1. …`, `2. …` in the **correct** order | At least 3 unique items. Do not put numbers or times in the items that give the order away. |
 | `match` | `- left => right` | At least 3 pairs, with unique left and right sides. |
+| `tf` | `A: sand` or `A: falsk` | The `Q:` line is a statement, not a question. The site always shows the options "Sand" and "Falsk" in that order. Keep the bank close to 50/50, and use words like "kun" or "alle" in true statements as well as false ones; the build prints both shares. |
 
 ## Output format
 
@@ -97,12 +98,13 @@ The answer lines depend on the type:
   "questions": [ … ] }
 ```
 
-Every question has `id`, `type` (`mcq`, `sort` or `match`), `area`, `scope`, `ref`, `topic`, `level`, `source`, `question`, `explanation` and optionally `tags`.
+Every question has `id`, `type` (`mcq`, `sort`, `match` or `tf`), `area`, `scope`, `ref`, `topic`, `level`, `source`, `question`, `explanation` and optionally `tags`.
 
 - `source` is the label the site shows above a question. For exam questions it is only the category name. For the others it is the module, chapter or case, for example "Modul 4 · Organisation".
 - `mcq` questions also have `multi`, `options` and `correct` (indexes into `options`).
 - `sort` questions have `items` in the correct order.
 - `match` questions have `pairs`.
+- `tf` questions have `options` (always `["Sand", "Falsk"]`) and `correct` (`[0]` for true, `[1]` for false).
 
 The `areas` lists on modules and chapters say which categories' general questions belong to that module or chapter. The site uses them for the "Medtag generelle spørgsmål" checkbox.
 

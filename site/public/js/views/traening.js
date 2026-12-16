@@ -3,7 +3,7 @@ import { el, mount, icon } from '../util.js';
 import { TYPE_LABELS, typeOf, practiceFilter } from '../bank.js';
 
 const COUNTS = [10, 20, 40, 0]; // 0 = alle
-const TYPE_IDS = ['single', 'multi', 'sort', 'match'];
+const TYPE_IDS = ['single', 'multi', 'sort', 'match', 'tf'];
 
 // Valgene huskes, mens siden er åben.
 const prefs = { categories: null, types: TYPE_IDS.slice(), count: 20 };

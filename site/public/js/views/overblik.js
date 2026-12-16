@@ -113,7 +113,7 @@ function weakCard(ctx, byArea) {
 
 function trainArea(ctx, area) {
   if (area === 'hvedebro') ctx.start({ kind: 'case', ref: 'hvedebro' });
-  else ctx.start({ kind: 'traening', categories: [area], types: ['single', 'multi', 'sort', 'match'], count: 20 });
+  else ctx.start({ kind: 'traening', categories: [area], types: ['single', 'multi', 'sort', 'match', 'tf'], count: 20 });
 }
 
 function typeCard(byType) {

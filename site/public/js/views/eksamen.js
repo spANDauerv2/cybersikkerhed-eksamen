@@ -57,7 +57,7 @@ export function renderEksamen(ctx) {
         el('ul', { class: 'rules' },
           el('li', {}, 'Den rigtige eksamen er ', el('strong', { text: 'skriftlig og varer 2 timer' }), ' med multiple choice i forskellige varianter. Den store eksamen her følger samme format.'),
           el('li', {}, 'Spørgsmålene ', el('strong', { text: 'trækkes tilfældigt' }), ' fra alle emner og blandes – det samme gør svarmulighederne. To eksamener bliver aldrig ens.'),
-          el('li', {}, 'Nogle spørgsmål har ', el('strong', { text: 'flere rigtige svar' }), '. Så skal alle de rigtige vælges. I sorteringsopgaver skal elementerne i rigtig rækkefølge, og i paropgaver skal hvert begreb parres med den rigtige beskrivelse.'),
+          el('li', {}, 'Nogle spørgsmål har ', el('strong', { text: 'flere rigtige svar' }), '. Så skal alle de rigtige vælges. I sorteringsopgaver skal elementerne i rigtig rækkefølge, i paropgaver skal hvert begreb parres med den rigtige beskrivelse, og ved sand/falsk skal du afgøre, om udsagnet er rigtigt.'),
           el('li', {}, 'Timeren starter, når du trykker start, og eksamen ', el('strong', { text: 'afleveres automatisk' }), ', når tiden er gået.'),
           el('li', {}, 'Du kan gå frem og tilbage. Først når du afleverer, ser du resultatet og en gennemgang af alle svar.')),
         choiceList,

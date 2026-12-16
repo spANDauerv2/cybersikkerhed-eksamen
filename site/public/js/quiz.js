@@ -8,6 +8,7 @@ const NOTES = {
   multi: 'Flere rigtige svar',
   sort: 'Træk i rigtig rækkefølge',
   match: 'Par hvert begreb med den rigtige beskrivelse',
+  tf: 'Er udsagnet sandt eller falsk?',
 };
 
 // ---------- Forberedelse af spørgsmål ----------
@@ -15,6 +16,7 @@ const NOTES = {
 function prepare(q) {
   const t = typeOf(q);
   if (t === 'single' || t === 'multi') return { id: q.id, order: shuffle(q.options.map((_, i) => i)) };
+  if (t === 'tf') return { id: q.id, order: [0, 1] }; // altid Sand, Falsk
   if (t === 'sort') {
     let order = shuffle(q.items.map((_, i) => i));
     if (order.every((v, i) => v === i)) order = [...order.slice(1), order[0]]; // start aldrig i den rigtige rækkefølge
@@ -209,6 +211,7 @@ export class QuizView {
   renderAnswer(q, i) {
     const t = typeOf(q);
     if (t === 'single' || t === 'multi') return this.renderChoices(q, i, t);
+    if (t === 'tf') return this.renderChoices(q, i, 'single');
     if (t === 'sort') return this.renderSort(q, i);
     return this.renderMatch(q, i);
   }
@@ -462,7 +465,7 @@ export class QuizView {
 
 function correctAnswerNode(q) {
   const t = typeOf(q);
-  if (t === 'single' || t === 'multi') return answerList(q.correct.map((i) => q.options[i]));
+  if (t === 'single' || t === 'multi' || t === 'tf') return answerList(q.correct.map((i) => q.options[i]));
   if (t === 'sort') return el('ol', { class: 'answer-list' }, q.items.map((text) => el('li', { text })));
   return el('ul', { class: 'answer-list' }, q.pairs.map((p) => el('li', {}, el('strong', { text: p.left }), ' → ', p.right)));
 }
@@ -476,7 +479,7 @@ function yourAnswerNode(item) {
   const { q, answer, answered } = item;
   const t = typeOf(q);
   if (!answered && t !== 'match') return el('span', { class: 'muted', text: 'Ikke besvaret' });
-  if (t === 'single' || t === 'multi') return answerList(answer.map((i) => q.options[i]));
+  if (t === 'single' || t === 'multi' || t === 'tf') return answerList(answer.map((i) => q.options[i]));
   if (t === 'sort') {
     return el('ol', { class: 'answer-list' }, answer.map((itemIndex, pos) =>
       el('li', { class: itemIndex === pos ? 'is-right' : 'is-wrong', text: q.items[itemIndex] })));
